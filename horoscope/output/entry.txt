@@ -1,0 +1,1 @@
+The stars say: commit early, commit often, and never deploy on a Friday. The stars have seen things.
